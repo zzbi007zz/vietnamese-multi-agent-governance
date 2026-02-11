@@ -1,0 +1,69 @@
+{
+  "agents": {
+    "director": {
+      "current_tier": "opus",
+      "current_context": 200000,
+      "upgrade_tier": null,
+      "downgrade_tier": "sonnet",
+      "max_context": 200000,
+      "min_context": 100000
+    },
+    "qc": {
+      "current_tier": "sonnet",
+      "current_context": 150000,
+      "upgrade_tier": "opus",
+      "downgrade_tier": "haiku",
+      "max_context": 200000,
+      "min_context": 50000
+    },
+    "accountant": {
+      "current_tier": "sonnet",
+      "current_context": 100000,
+      "upgrade_tier": "opus",
+      "downgrade_tier": "haiku",
+      "max_context": 150000,
+      "min_context": 50000
+    },
+    "planner": {
+      "current_tier": "opus",
+      "current_context": 138240,
+      "upgrade_tier": "opus",
+      "downgrade_tier": "haiku",
+      "max_context": 200000,
+      "min_context": 50000
+    },
+    "tester": {
+      "current_tier": "sonnet",
+      "current_context": 100000,
+      "upgrade_tier": "opus",
+      "downgrade_tier": "haiku",
+      "max_context": 150000,
+      "min_context": 50000
+    },
+    "code-reviewer": {
+      "current_tier": "sonnet",
+      "current_context": 100000,
+      "upgrade_tier": "opus",
+      "downgrade_tier": "haiku",
+      "max_context": 150000,
+      "min_context": 50000
+    }
+  },
+  "model_tiers": {
+    "opus": {
+      "cost": 3,
+      "quality": 10,
+      "description": "Highest quality, best for complex tasks"
+    },
+    "sonnet": {
+      "cost": 2,
+      "quality": 7,
+      "description": "Balanced quality and efficiency"
+    },
+    "haiku": {
+      "cost": 1,
+      "quality": 5,
+      "description": "Fast and economical, for simple tasks"
+    }
+  }
+}
